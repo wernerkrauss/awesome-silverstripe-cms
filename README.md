@@ -80,6 +80,7 @@ Outdated items can be found in the [archive](ARCHIVE.md).
 
 ### General Modules
 - [Multiuser editing alert](https://github.com/silverstripe/silverstripe-multiuser-editing-alert) -  Alerts users in the Silverstripe CMS when multiple people are editing the same page.
+- [Plandalf for Silverstripe](https://github.com/plandalf/plandalf-silverstripe) - Adds a buy button, a checkout or a countdown timer to pages through an Elemental block or shortcodes. Needs a Plandalf account.
 
 ### I18N (Internationalisation)
 - [Fluent](https://github.com/tractorcow-farm/silverstripe-fluent) - Multi-language translate module for Silverstripe, without having to manage separate site trees.
